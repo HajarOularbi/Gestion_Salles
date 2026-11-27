@@ -1,0 +1,7 @@
+build/
+lib/
+logs.txt
+*.dat
+*.csv
+*.class
+.idea/
