@@ -1,0 +1,27 @@
+2026-11-27 11:54:53 | serveur | DEMARRAGE | port 5000
+2026-11-27 11:55:40 | anonyme | LOGIN | ECHEC - Erreur serveur : No suitable driver found for jdbc:mysql://localhost:3306/ReservationDB?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-11-27 11:55:47 | anonyme | LOGIN | ECHEC - Erreur serveur : No suitable driver found for jdbc:mysql://localhost:3306/ReservationDB?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-11-27 11:57:55 | anonyme | LOGIN | ECHEC - Erreur serveur : No suitable driver found for jdbc:mysql://localhost:3306/ReservationDB?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-11-27 11:59:22 | serveur | DEMARRAGE | port 5000
+2026-11-27 11:59:43 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 11:59:44 | admin@ensa.ma | STATS | SUCCES
+2026-11-27 11:59:44 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 11:59:44 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:10:19 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:10:25 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:10:26 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:11:22 | admin@ensa.ma | EXPORT_CSV | ECHEC - Cannot invoke "java.io.File.isInvalid()" because "file" is null
+2026-11-27 12:12:39 | admin@ensa.ma | STATS | SUCCES
+2026-11-27 12:12:40 | admin@ensa.ma | STATS | SUCCES
+2026-11-27 12:13:26 | admin@ensa.ma | ADD_RESERVATION | SUCCES
+2026-11-27 12:13:29 | admin@ensa.ma | STATS | SUCCES
+2026-11-27 12:13:29 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:13:29 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:13:48 | admin@ensa.ma | SAUVEGARDE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:13:56 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:13:58 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:13:59 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:13:59 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:14:00 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:14:01 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
+2026-11-27 12:26:45 | admin@ensa.ma | EXPORT_CSV | SUCCES - reservations.csv
