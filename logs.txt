@@ -25,3 +25,10 @@
 2026-11-27 12:14:00 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
 2026-11-27 12:14:01 | admin@ensa.ma | LECTURE_BINAIRE | SUCCES - reservations.dat
 2026-11-27 12:26:45 | admin@ensa.ma | EXPORT_CSV | SUCCES - reservations.csv
+2026-11-27 12:54:04 | serveur | DEMARRAGE | port 5000
+2026-11-27 12:54:25 | anonyme | LOGIN | ECHEC - Erreur serveur : No suitable driver found for jdbc:mysql://localhost:3306/ReservationDB?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-11-27 12:56:39 | serveur | DEMARRAGE | port 5000
+2026-11-27 12:56:51 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:56:51 | admin@ensa.ma | STATS | SUCCES
+2026-11-27 12:56:51 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:56:51 | admin@ensa.ma | LIST_SALLES | SUCCES
